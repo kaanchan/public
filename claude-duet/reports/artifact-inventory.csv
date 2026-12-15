@@ -1,0 +1,36 @@
+path,class,confidence,reason,size,last_commit,commits,named_by
+.claude/settings.json,supporting,medium,lives in a supporting folder,3,2026-07-16,2,0
+.gitattributes,final,high,"entry point, manifest or root config",751,2026-07-13,1,0
+CLAUDE.md,final,high,"entry point, manifest or root config",97,2026-09-06,2,0
+README.md,final,high,"entry point, manifest or root config",330,2026-05-04,4,0
+dress-recovery-dashboard/README.md,final,high,"entry point, manifest or root config",1631,2026-05-04,2,0
+dress-recovery-dashboard/charts.js,final,medium,named by 8 other file(s),19939,2026-06-29,9,8
+dress-recovery-dashboard/config.js,final,medium,named by 5 other file(s),629,2026-06-29,3,5
+dress-recovery-dashboard/data.js,final,medium,named by 14 other file(s),13850,2026-06-29,5,14
+dress-recovery-dashboard/i18n.js,final,medium,named by 4 other file(s),97731,2026-06-30,13,4
+dress-recovery-dashboard/images/.gitkeep,supporting,medium,lives in a supporting folder,0,2026-05-04,1,0
+dress-recovery-dashboard/index.html,final,high,"entry point, manifest or root config",39915,2026-05-13,6,5
+dress-recovery-dashboard/scoring.js,final,medium,named by 3 other file(s),8549,2026-05-13,2,3
+dress-recovery-dashboard/tabs.js,final,medium,named by 3 other file(s),31027,2026-06-29,9,3
+lia-dissertation/data/20260602_1400-feedback.js,supporting,medium,lives in a supporting folder,76094,2026-06-03,1,1
+lia-dissertation/data/20260602_1400-feedback.json,supporting,medium,lives in a supporting folder,57039,2026-06-03,1,0
+lia-dissertation/data/annotated-doc-review.js,supporting,medium,lives in a supporting folder,108104,2026-05-31,1,1
+lia-dissertation/data/annotated-doc.js,supporting,medium,lives in a supporting folder,160669,2026-06-01,3,1
+lia-dissertation/data/reports.js,supporting,medium,lives in a supporting folder,100211,2026-05-31,1,4
+lia-dissertation/data/review-config.js,supporting,medium,lives in a supporting folder,643,2026-06-03,3,1
+lia-dissertation/data/review-index.js,supporting,medium,lives in a supporting folder,764,2026-06-03,1,1
+lia-dissertation/data/v1-feedback.js,supporting,medium,lives in a supporting folder,90886,2026-05-31,2,1
+lia-dissertation/data/v1-feedback.json,supporting,medium,lives in a supporting folder,68140,2026-05-31,1,1
+lia-dissertation/data/v2-feedback.js,supporting,medium,lives in a supporting folder,110070,2026-06-01,1,1
+lia-dissertation/data/v2-feedback.json,supporting,medium,lives in a supporting folder,82530,2026-06-03,1,0
+lia-dissertation/data/v3-feedback.js,supporting,medium,lives in a supporting folder,116158,2026-06-03,1,1
+lia-dissertation/data/v3-feedback.json,supporting,medium,lives in a supporting folder,87095,2026-06-03,1,0
+lia-dissertation/index.html,final,high,"entry point, manifest or root config",149049,2026-06-03,10,5
+private/analytics/index.html,final,high,"entry point, manifest or root config",27319,2026-06-20,1,4
+private/tasks/index.html,final,high,"entry point, manifest or root config",35297,2026-06-20,1,5
+private/voice-compare/cosyvoice2_es.wav,final,medium,named by 1 other file(s),2425004,2026-06-19,1,1
+private/voice-compare/elvira_es.wav,final,medium,named by 1 other file(s),1610964,2026-06-19,1,1
+private/voice-compare/f5tts_es.wav,final,medium,named by 1 other file(s),2062796,2026-06-19,1,1
+private/voice-compare/index.html,final,high,"entry point, manifest or root config",9282,2026-06-19,4,5
+private/voice-compare/reference_20s.wav,final,medium,named by 1 other file(s),640044,2026-06-19,1,1
+private/voice-compare/seamless_m4t_es.wav,final,medium,named by 1 other file(s),350764,2026-06-19,1,1
