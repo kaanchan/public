@@ -1,0 +1,43 @@
+{
+ "repo": "kaanchan__public",
+ "tracked_files": 35,
+ "opdocs": [
+  {
+   "file": "CLAUDE.md",
+   "lines": 3,
+   "last_commit": "2026-09-06"
+  },
+  {
+   "file": "README.md",
+   "lines": 11,
+   "last_commit": "2026-05-04"
+  },
+  {
+   "file": "dress-recovery-dashboard/README.md",
+   "lines": 40,
+   "last_commit": "2026-05-04"
+  }
+ ],
+ "opdoc_count": 3,
+ "code_files": 25,
+ "env_in_code": 0,
+ "has_config": true,
+ "tests": 0,
+ "test_timing": false,
+ "last_commit": "2026-09-06",
+ "default_branch": "main",
+ "hardcoded_total": 0,
+ "findings": [
+  {
+   "kind": "stale-doc",
+   "severity": "medium",
+   "file": "README.md",
+   "line": 1,
+   "text": "last changed 2026-05-04; 33 code commits since (latest code 2026-07-16)",
+   "evidence": "git log",
+   "guess": true
+  }
+ ],
+ "ignored_local_refs": 0,
+ "seconds": 0.0
+}
