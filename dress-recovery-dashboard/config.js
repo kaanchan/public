@@ -6,7 +6,7 @@ const CONFIG = {
   header: {
     badge:       'Updated May 16',
     title:       "KA's Recovery",
-    subtitle:    'Lab results · April 8 to May 16, 2026 · 37 days tracked · Discharged Apr 25',
+    subtitle:    'Lab results · April 8 to May 16, 2026 · 36 days tracked · Discharged Apr 25',
     phase:       'RECOVERY · DAY 37 · HOME'
   },
   defaults: {
