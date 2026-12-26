@@ -28,8 +28,22 @@ const COMP_MARKERS={
   UO:   {sys:'kidney', dir:'higher',  best:1500, warn:400,   crit:100,   worst:0},
 };
 
-function cNorm(key,val){
-  if(val==null||isNaN(val))return null;
+/* The ONE definition of "is this cell a real reading". Accepts ONLY a finite
+   number or a non-blank numeric string. Number() turns '', '  ', [] and null into 0 and
+   true into 1, so a bare val==null||isNaN(val) guard let a blank lab cell score a
+   lower-is-better marker as a perfect 100 and badge as abnormal-low.
+   Anything not a real reading is a gap: null.
+   Used by cNorm (here) and vstatus (charts.js) — do not re-inline the guard. */
+function readingOf(raw){
+  const val = typeof raw==='number' ? raw
+            : (typeof raw==='string'&&raw.trim()!=='') ? Number(raw)
+            : NaN;
+  return isFinite(val) ? val : null;
+}
+
+function cNorm(key,raw){
+  const val=readingOf(raw);
+  if(val===null)return null;
   const m=COMP_MARKERS[key];if(!m)return null;
   if(m.dir==='lower'){
     if(val<=m.best)return 100;
