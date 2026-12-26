@@ -83,7 +83,7 @@ function daysAgo(dateStr){
 }
 
 /* Status helpers */
-function vstatus(v,m){if(v==null||isNaN(v))return'unk';if(v>=m.nL&&v<=m.nH)return'ok';return v>m.nH?'hi':'lo';}
+function vstatus(raw,m){const v=readingOf(raw);if(v===null)return'unk';if(v>=m.nL&&v<=m.nH)return'ok';return v>m.nH?'hi':'lo';}
 function isTxDriven(mKey){return TX_DIRECT.includes(mKey)&&M[mKey].v.slice(-3).some((_,i)=>TX_IDX.includes(M[mKey].v.length-3+i));}
 function trendOf(mKey,m){
   if(m.dial)return'dial';
