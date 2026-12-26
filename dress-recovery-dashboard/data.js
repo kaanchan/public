@@ -111,7 +111,7 @@ const TIMELINE=[
   {d:'Apr 22',tags:['procedure'],t:'Bladder flush, internal scope. Chest catheter confirmed for outpatient dialysis.'},
   {d:'Apr 23',tags:['procedure','kidney'],t:'Foley catheter removed. Dialysis session. Amoxicillin continues.'},
   {d:'Apr 24',tags:['liver','milestone'],t:'ALT enters normal range — both AST and ALT now fully normal. Liver injury phase complete. 🎉 Post-dialysis creatinine 6.67 (lowest since week 1). GFR of 10 (highest post-dialysis in two weeks).'},
-  {d:'Apr 25',tags:['kidney','milestone'],t:'🏡 Discharged home. Outpatient dialysis continues. First independent urine output recorded: 445 mL. ALT confirmed below detection threshold. Platelets touch 150 — lower edge of normal.'},
+  {d:'Apr 25',tags:['kidney','milestone'],t:'🏡 Discharged home. Outpatient dialysis continues. First independent urine output recorded: 445 mL. ALT confirmed below detection threshold (<7). Platelets touch 150 — lower edge of normal.'},
   {d:'Apr 26',tags:['kidney'],t:'Urine output 605 mL — rising.'},
   {d:'Apr 27',tags:['kidney'],t:'Urine output 895 mL — crossed the 800 mL/day normal floor.'},
   {d:'Apr 28',tags:['kidney','procedure'],t:'First outpatient dialysis. 242 min, 2.9 L removed. Pre 81.0 kg, post 78.0 kg. Kt/V 1.12, URR 61% — first-session calibration. Urine output 1,055 mL.'},
@@ -124,5 +124,5 @@ const TIMELINE=[
   {d:'May 7', tags:['kidney','procedure'],t:'Fifth outpatient dialysis (Treatment #5).'},
   {d:'May 9', tags:['kidney','milestone'],t:'🎉 Sixth outpatient dialysis (Treatment #6). Creatinine 1.98 — down from a peak of 12.52. BUN 20. Kidneys approaching near-normal waste clearance independently.'},
   {d:'May 12',tags:['kidney','procedure'],t:'Seventh outpatient dialysis (Treatment #7). 24-hour urine collection complete — 2,940 mL measured directly, confirming strong independent kidney output. Creatinine 1.66, eGFR ~52, BUN 16.'},
-  {d:'May 16',tags:['kidney','milestone'],t:'🎉 Dialysis catheter removed — KA is free of the catheter after the nephrologist confirmed it on May 15. Outpatient metabolic panel (no dialysis): eGFR 65, the first reading above the 60 normal threshold. Creatinine 1.37, BUN 19. Liver panel fully normal: AST 28, ALT 44, ALP 73, bilirubin 0.6. KA has since resumed full-time work — full recovery.'},
+  {d:'May 16',tags:['kidney','milestone'],t:'🎉 Dialysis catheter removed — KA is free of the catheter after the nephrologist confirmed it on May 15. Outpatient metabolic panel (no dialysis): eGFR 65, the first reading above the 60 normal threshold. Creatinine 1.37, BUN 19. Liver panel fully normal: AST 28, ALT 44, ALP 73, bilirubin 0.6. KA has since resumed full-time work.'},
 ];

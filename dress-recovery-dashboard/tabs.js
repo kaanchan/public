@@ -34,8 +34,8 @@ function renderOverview(){
       <p><strong>${t('story_prog_l')}</strong>${t('story_prog')}</p>
       <p><strong>${t('story_asof_l')}</strong>${t('story_asof')}</p>
       <div class="meta-row">
-        <div class="meta-pill"><div class="lbl">${t('mp_days_l')}</div><div class="val"><em>27</em></div></div>
-        <div class="meta-pill"><div class="lbl">${t('mp_dial_l')}</div><div class="val"><em>11</em></div></div>
+        <div class="meta-pill"><div class="lbl">${t('mp_days_l')}</div><div class="val"><em>${new Set(DATES.map(d=>d.replace(/ [AP]M$/,''))).size}</em></div></div>
+        <div class="meta-pill"><div class="lbl">${t('mp_dial_l')}</div><div class="val"><em>${DIAL_IDX.length}</em></div></div>
         <div class="meta-pill"><div class="lbl">${t('mp_tx_l')}</div><div class="val"><em>4</em></div></div>
         <div class="meta-pill"><div class="lbl">${t('mp_liver_l')}</div><div class="val">${t('mp_liver_v')} <em>🎉</em></div></div>
         <div class="meta-pill"><div class="lbl">${t('mp_uo_l')}</div><div class="val"><em>445→2,940 mL</em></div></div>
